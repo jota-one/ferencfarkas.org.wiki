@@ -9,10 +9,10 @@ todo
 todo
 
 # Containers
-## accordion
+## collapsible
 todo
 
-## collapsible
+## accordion
 todo
 
 ## slides
@@ -25,27 +25,28 @@ todo
 ## image
 todo
 
-## audioplayer
+## audioplayer
 todo
 
 ## vimeo
 => https://gohugo.io/content-management/shortcodes/#vimeo
 
-## youtube
+## youtube
 => https://gohugo.io/content-management/shortcodes/#youtube
 
-## tweet
+## tweet
 => https://gohugo.io/content-management/shortcodes/#tweet
 
 # Links
-## ref and relref
+## rel and relfef
 => https://gohugo.io/content-management/shortcodes/#ref-and-relref
 
-## more
+## more
 todo
 
-## download
+## download
 todo
 
-## button
+# Actions
+## button
 todo
